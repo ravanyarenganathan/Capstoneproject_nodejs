@@ -14,7 +14,7 @@ app.use(express.static('public'));
 
 // Route handling
 app.use('/api/users', userRoutes);
-app.use('/api/users', exerciseRoutes);
+app.use('/api/users', exerciseRoutes); // TEST
 
 const PORT = 3000;
 app.listen(PORT, () => {
